@@ -62,3 +62,7 @@ coverage.xml
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Kaggle credentials
+kaggle.json
+.kaggle/
